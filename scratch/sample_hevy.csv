@@ -1,0 +1,13 @@
+title,start_time,end_time,description,exercise_title,set_index,set_type,weight_kg,reps,distance_meters,duration_seconds,rpe,exercise_notes,workout_duration
+Leg Day 🔥,2026-06-05 18:00:00,2026-06-05 19:15:00,Squat progression felt solid.,Squat (Barbell),1,normal,80,8,,,8,,1h 15m
+Leg Day 🔥,2026-06-05 18:00:00,2026-06-05 19:15:00,Squat progression felt solid.,Squat (Barbell),2,normal,90,6,,,8.5,,1h 15m
+Leg Day 🔥,2026-06-05 18:00:00,2026-06-05 19:15:00,Squat progression felt solid.,Squat (Barbell),3,normal,100,4,,,9,,1h 15m
+Leg Day 🔥,2026-06-05 18:00:00,2026-06-05 19:15:00,Squat progression felt solid.,Leg Press,1,normal,150,10,,,8,,1h 15m
+Leg Day 🔥,2026-06-05 18:00:00,2026-06-05 19:15:00,Squat progression felt solid.,Leg Press,2,normal,180,8,,,9,,1h 15m
+Leg Day 🔥,2026-06-05 18:00:00,2026-06-05 19:15:00,Squat progression felt solid.,Leg Press,3,dropset,120,12,,,8.5,,1h 15m
+Upper Body Pump,2026-06-06 09:00:00,2026-06-06 10:00:00,Chest and back focus.,Bench Press (Barbell),1,warmup,60,10,,,6,,60
+Upper Body Pump,2026-06-06 09:00:00,2026-06-06 10:00:00,Chest and back focus.,Bench Press (Barbell),2,normal,80,8,,,8,,60
+Upper Body Pump,2026-06-06 09:00:00,2026-06-06 10:00:00,Chest and back focus.,Bench Press (Barbell),3,normal,80,8,,,8.5,,60
+Upper Body Pump,2026-06-06 09:00:00,2026-06-06 10:00:00,Chest and back focus.,Bench Press (Barbell),4,failure,85,6,,,10,,60
+Upper Body Pump,2026-06-06 09:00:00,2026-06-06 10:00:00,Chest and back focus.,Bent Over Row (Barbell),1,normal,50,12,,,8,,60
+Upper Body Pump,2026-06-06 09:00:00,2026-06-06 10:00:00,Chest and back focus.,Bent Over Row (Barbell),2,normal,60,10,,,9,,60
